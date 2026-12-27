@@ -115,7 +115,7 @@ DigiMARG is a full-featured bus tracking application designed for the Punjab reg
 ## 📁 Project Structure
 
 ```
-bus-tracking/
+DigiMARG/
 ├── src/
 │   ├── components/          # React components
 │   │   ├── AdminHome.jsx    # Admin dashboard
@@ -141,7 +141,6 @@ bus-tracking/
 │   └── testDataGenerator.js # Test data utilities
 ├── public/                  # Static assets
 ├── dist/                    # Build output
-├── functions/               # Firebase Functions (Node.js)
 ├── firebase.js              # Firebase configuration
 ├── firebase.json            # Firebase config
 ├── database.rules.json     # Firebase security rules
@@ -161,8 +160,8 @@ bus-tracking/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd bus-tracking
+git clone https://github.com/ShyamMohanvis/DigiMARG.git
+cd DigiMARG
 ```
 
 ### Step 2: Install Dependencies
